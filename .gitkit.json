@@ -1,0 +1,12 @@
+{
+  "repoUrl": null,
+  "defaultBranch": "main",
+  "autoPush": true,
+  "autoFetch": false,
+  "commitStyle": "conventional",
+  "customPrefix": null,
+  "aiEnabled": true,
+  "aiApiKey": "AIzaSyC8BRs1EHgV7NqA7PSTUxWl7v4gDIGhoGc",
+  "aiModel": "gemini-pro",
+  "setupDate": "2025-12-24T11:57:20.318Z"
+}
